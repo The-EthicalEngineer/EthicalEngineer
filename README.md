@@ -1,11 +1,11 @@
-<h1 align="center">Hi 👋, I'm Michael Kerr</h1>
+<h1 align="center">Hi 👋, I go by Ethical Engineer</h1>
 <h2 align="center">An engineer with an interest in Configuration Management and Ethics</h2>
 
 - 🔭 I’m currently working on a web-app to assist with Configuration Management in **Python Django**
 
 - 🌱 I’m currently learning more about **Data Science & Workflows**
 
-- 📫 How to reach me **kerr.michaelandrew@gmail.com**
+- 📫 How to reach me **ethicalengineering@proton.me**
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> 
